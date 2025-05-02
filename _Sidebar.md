@@ -4,7 +4,7 @@ TODO
 
 Customizable Shop UI
 ---
-TODO
+[Coin/BP-based Shop Guidance](https://github.com/mudskipper13/pokeemerald/wiki/Coin-BP%E2%80%90based-Shop-Guidance)
 
 Field Mugshot
 ---
